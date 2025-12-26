@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Maafin Aku Sayanggg 🥺</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Comic Sans MS', cursive;
+        background: linear-gradient(135deg, #ffd6e8, #ffeef5);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    .page {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        animation: fadeIn 1s;
+        max-width: 90%;
+    }
+
+    .active {
+        display: flex;
+    }
+
+    img {
+        width: 220px;
+        border-radius: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    .long-text {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #ff4f87;
+        max-height: 60vh;
+        overflow-y: auto;
+        padding: 10px;
+    }
+
+    h1 {
+        color: #ff4f87;
+        margin-bottom: 20px;
+    }
+
+    button {
+        padding: 14px 22px;
+        font-size: 16px;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        margin: 10px;
+        transition: 0.3s;
+    }
+
+    .yes {
+        background-color: #ff6fae;
+        color: white;
+    }
+
+    .no {
+        background-color: #ffc0cb;
+        color: white;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+    <img src="azkya.jpeg" alt="foto kamu">
+    <h1>maafin akuuu sayanggg 🥺💗</h1>
+    <div>
+        <button class="yes" onclick="kePage2()">iya di maafin</button>
+        <button class="no" onclick="alert('GABOLEEE KLIK YANG INIII 😤💔')">ngga</button>
+    </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+    <h1>YEEEAYYYY 🥹💖<br>makasih yaa</h1>
+    <button class="yes" onclick="kePage3()">klik di sinii yaa 💕</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+    <img src="berdua.jpeg" alt="foto berdua">
+
+    <div class="long-text">
+        EKHMMM sayang aku minta maaf 😔 aku ngerasa kemarin aku terlalu egois sama kamu. 
+        aku sering marah-marah gak jelas, suka cuekin kamu tiba-tiba. aku jadi kayak gitu 
+        karena aku udah nyaman banget dan sayang banget sama kamu. aku tuh pengen banget 
+        diperhatiin dan disayang terus sama kamu :( aku juga sering mempermasalahkan hal kecil 
+        sampe aku ajak kamu putus terus, padahal sebenernya aku gak pernah niat putus beneran, 
+        aku cuma caper sama kamuuu 😭 tapi kadang kamu malah iyain, eh tapi ujung-ujungnya 
+        kamu yang minta maaf ke aku. kamu sering nurunin ego kamu buat aku yaa sayangg 🥹<br><br>
+
+        aku kangen banget sama kamu. aku gak bisa didiemin terus kayak gini. aku mau kamuuu. 
+        aku takut kamu pergi dari aku. please come back. hug me right now 🤍<br><br>
+
+        sekali lagi maafin aku yaa. aku sering mikirin ego aku sendiri tanpa mikirin perasaan kamu. 
+        aku mohon jangan tinggalin aku sekarang. hidup aku masih acak-acakan dan aku butuh kamu 
+        sebagai support system, tempat cerita, tempat ngeluh, dan semuanya. makasih yaa udah 
+        mau ngertiin aku, ngalah terus, sabar ngadepin mood aku yang masih kayak anak kecil. 
+        makasih udah bertahan sejauh ini dan nerima aku apa adanya. im not a good person btw 🙂<br><br>
+
+        <strong>AZKYAA SAYANG PAPAJARR FOREVERRR 💕</strong>
+    </div>
+
+    <audio id="lagu" loop muted>
+        <source src="ssstik.io_1766752431465.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<script>
+function kePage2() {
+    document.getElementById("page1").classList.remove("active");
+    document.getElementById("page2").classList.add("active");
+}
+
+function kePage3() {
+    document.getElementById("page2").classList.remove("active");
+    document.getElementById("page3").classList.add("active");
+
+    const lagu = document.getElementById("lagu");
+    lagu.play(); // mulai muted
+}
+
+document.addEventListener("click", function () {
+    const lagu = document.getElementById("lagu");
+    lagu.muted = false;
+    lagu.play();
+}, { once: true });
+</script>
+
+</body>
+</html>
